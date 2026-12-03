@@ -1,8 +1,8 @@
 # EXPERIMENT NO. 6 – CHARACTERISTICS OF LVDT
 
-| **Name:** | | **Reg. No.:** | |
+| **Name:** |Tharun.R | **Reg. No.:** |26016280 |
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:** | 03/12/2026| **Batch / Section:** |19EE305 |
 
 ---
 
@@ -47,7 +47,8 @@ In practice, a small residual voltage is observed at the null position due to ca
 
 ## CIRCUIT DIAGRAM
 
-*[ Insert the LVDT construction / circuit diagram here ]*
+<img width="1245" height="1131" alt="WhatsApp Image 2026-12-03 at 3 40 37 PM" src="https://github.com/user-attachments/assets/982a8b5b-5f31-4c62-a75b-78aae8292715" />
+
 
 **Figure 1:** LVDT – construction and circuit diagram
 
