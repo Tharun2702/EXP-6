@@ -111,8 +111,9 @@ Paste screenshots from the Virtual Lab showing the input voltage and frequency s
 ΔVo – change in output voltage; Δx – corresponding change in core displacement.
 
 ## MODEL GRAPH
+<img width="1218" height="960" alt="WhatsApp Image 2026-12-05 at 8 42 35 PM" src="https://github.com/user-attachments/assets/cbf3a17c-de65-4de6-af9f-90c5bd970620" />
+<img width="1134" height="960" alt="WhatsApp Image 2026-12-05 at 8 44 02 PM" src="https://github.com/user-attachments/assets/c38cf045-0edb-4a19-b96d-e8acbabdbdd6" />
 
-### Displacement vs output voltage (positive and negative directions)
 
 *[ Paste / draw the displacement vs output voltage graph here ]*
 
